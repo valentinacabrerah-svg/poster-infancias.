@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Infancia, sexualidad y juego — Póster académico</title>
+<style>
+:root{--bg:#f6f1ea;--surface:#fffdf9;--ink:#2b211b;--mute:#6b5d53;--line:#e3d8cb;--a:#b5532b;--a-soft:#f6e1d4;--b:#2f6f86;--b-soft:#d9ebf1;--ok:#3d7a4f;--ok-soft:#dcefe1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c1613;--surface:#262019;--ink:#f1e9e0;--mute:#b3a597;--line:#3b3229;--a:#e8895e;--a-soft:#3d2a20;--b:#7cc0d8;--b-soft:#1f3640;--ok:#7fc395;--ok-soft:#203528;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1c1613;--surface:#262019;--ink:#f1e9e0;--mute:#b3a597;--line:#3b3229;--a:#e8895e;--a-soft:#3d2a20;--b:#7cc0d8;--b-soft:#1f3640;--ok:#7fc395;--ok-soft:#203528;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;margin:0}
+header{padding:28px 20px 22px;background:var(--a);color:#fff8f2;border-bottom:6px solid var(--b)}
+header .in,main,nav .in,footer{max-width:1200px;margin:0 auto}
+h1{font-size:clamp(2rem,6vw,3.6rem);letter-spacing:-.01em}
+header p{margin:10px 0 0;max-width:60ch;font-family:Georgia,serif;font-size:clamp(1.05rem,2.4vw,1.35rem);font-style:italic}
+.meta{font:.85rem/1.4 system-ui,sans-serif;font-style:normal;opacity:.9;margin-top:14px!important}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav .in{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;align-items:center}
+nav a,nav button{flex:none;font:inherit;font-size:.85rem;padding:6px 12px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--ink);text-decoration:none;cursor:pointer}
+nav button{margin-left:auto;background:var(--ink);color:var(--bg)}
+main{padding:20px 16px 8px;display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:900px){main{grid-template-columns:repeat(6,1fr);padding:24px 20px}.s1{grid-column:span 3}.s2{grid-column:span 3}.s3{grid-column:span 6}.s4{grid-column:span 3}.s5{grid-column:span 3}.s6{grid-column:span 3}.s7{grid-column:span 3}.s8{grid-column:span 6}.s9{grid-column:span 6}}
+section{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--a);border-radius:10px;padding:18px}
+section.b{border-left-color:var(--b)}
+section h2{font-size:1.35rem;margin-bottom:10px}
+section h2 span{color:var(--mute);font-size:.8em;margin-right:6px}
+p{margin:.5em 0}
+.lead{font-family:Georgia,serif;font-size:1.05rem}
+.hint{font-size:.85rem;color:var(--mute)}
+details{border:1px solid var(--line);border-radius:8px;margin:8px 0;background:var(--bg)}
+summary{cursor:pointer;padding:11px 14px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::after{content:"+";color:var(--a);font-weight:700}
+details[open] summary::after{content:"–"}
+summary::-webkit-details-marker{display:none}
+details>div{padding:0 14px 12px;color:var(--mute)}
+.cmp .row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.cmp .row div{padding:10px 12px;border-radius:8px;font-size:.95rem}
+.cmp .j{background:var(--b-soft);border-left:4px solid var(--b)}
+.cmp .x{background:var(--a-soft);border-left:4px solid var(--a)}
+.cmp b{display:block;font-size:.75rem;color:var(--mute);font-weight:600;margin-bottom:2px}
+@media(max-width:520px){.cmp .row{grid-template-columns:1fr}}
+.cols{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:700px){.cols{grid-template-columns:1fr 1fr}}
+.cols ul{margin:6px 0 0;padding-left:18px}
+.cols .col{padding:12px;border-radius:8px}
+.cols h3{font-size:1.05rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{font:inherit;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ok-soft);border-color:var(--ok);color:var(--ok);font-weight:600}
+.out{min-height:3.2em;padding:10px 12px;border-radius:8px;background:var(--ok-soft);color:var(--ink)}
+.flip{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:420px){.flip{grid-template-columns:1fr}}
+.card{font:inherit;text-align:left;min-height:120px;padding:14px;border-radius:10px;border:1px solid var(--line);background:var(--b-soft);color:var(--ink);cursor:pointer}
+.card strong{display:block;font-family:Georgia,serif;font-size:1.05rem}
+.card small{display:block;margin-top:6px;color:var(--mute)}
+.card[aria-pressed="true"]{background:var(--ok-soft);border-color:var(--ok)}
+.card .back{display:none}
+.card[aria-pressed="true"] .back{display:block}
+.card[aria-pressed="true"] .front{display:none}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{margin:6px 0}
+.chk label{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer}
+.chk input{margin-top:4px;accent-color:var(--ok);width:18px;height:18px;flex:none}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+.fin{background:var(--ink);color:var(--bg);border-left-color:var(--b)}
+.fin p{margin:.4em 0}
+.fin .claim{font-family:Georgia,serif;font-size:1.4rem;margin-top:14px}
+footer{padding:8px 20px calc(28px + env(safe-area-inset-bottom,0px));color:var(--mute);font-size:.85rem}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>Infancia, sexualidad y juego</h1>
+<p>Educar también es prevenir: aportes para la intervención profesional en la prevención de la violencia sexual</p>
+<p class="meta">Diplomatura Infancias e Instituciones - INAU Universidad de Atlántida</p>
+</div></header>
+
+<nav><div class="in">
+<a href="#problema">Problema</a><a href="#marco">Marco</a><a href="#criterios">Juego vs. abuso</a><a href="#alertas">Alertas</a><a href="#ceremonias">Ceremonias</a><a href="#proteccion">Protección</a><a href="#practica">Práctica</a><a href="#reflexion">Reflexión</a><a href="#conclusiones">Conclusiones</a>
+<button id="all" type="button">Expandir todo</button>
+</div></nav>
+
+<main>
+<section class="s1" id="problema">
+<h2><span>1</span>Problema y justificación</h2>
+<p class="lead">La sexualidad es una dimensión constitutiva de la vida desde la infancia. Abordarla con información adecuada a la edad, escucha y diálogo es una estrategia de prevención de la violencia sexual, y no un factor de riesgo.</p>
+<p>Este póster sintetiza criterios para distinguir las exploraciones propias del desarrollo de las conductas que implican vulneración de derechos, y propone acciones de prevención desde la vida cotidiana.</p>
+<p class="hint">Respetar sus cuerpos, sus palabras y sus decisiones es construir hoy una infancia más segura.</p>
+</section>
+
+<section class="s2 b" id="marco">
+<h2><span>2</span>Marco conceptual</h2>
+<details open><summary>Sexualidad integral</summary><div>Excede lo biológico: comprende emociones, vínculos, conocimiento del cuerpo, identidad y formas de relacionarnos.</div></details>
+<details><summary>Infancia con derechos</summary><div>Niños y niñas como sujetos de derecho, con capacidad progresiva de decidir sobre su cuerpo y su palabra.</div></details>
+<details><summary>Prevención</summary><div>Se construye desde el cuidado, la escucha y el respeto. El abuso sexual nunca es culpa de la víctima.</div></details>
+</section>
+
+<section class="s3" id="criterios">
+<h2><span>3</span>Criterios de diferenciación</h2>
+<div class="cols">
+<div class="col" style="background:var(--b-soft)"><h3>Juegos y exploraciones</h3><ul><li>Forman parte del desarrollo y suelen ser espontáneos.</li><li>Tienen carácter exploratorio.</li><li>Son acordes a la edad de quienes participan.</li></ul></div>
+<div class="col" style="background:var(--a-soft)"><h3>Abuso y conductas problemáticas</h3><ul><li>Generan malestar, incomodidad, miedo o silencio.</li><li>Involucran desigualdad de edad o de poder.</li><li>Pueden ser persistentes o invasivos.</li><li>Implican vulneración de derechos.</li></ul></div>
+</div>
+<p class="hint" style="margin-top:14px">Tocá cada criterio para compararlos.</p>
+<div class="cmp" id="cmp"></div>
+</section>
+
+<section class="s4 b" id="alertas">
+<h2><span>4</span>Indicadores de alerta</h2>
+<p class="hint">Ningún indicador es concluyente por sí solo: requieren lectura contextual y trabajo interdisciplinario.</p>
+<details><summary>Conductas persistentes o invasivas</summary><div>Repetición que no cede ante la intervención adulta o que se impone a otros niños o niñas.</div></details>
+<details><summary>Malestar, miedo o silencio</summary><div>Incomodidad expresada o contenida, cambios en el estado emocional, dificultad para hablar del tema.</div></details>
+<details><summary>Diferencias de edad o poder</summary><div>Asimetrías que condicionan la posibilidad de decir “no” o de consentir libremente.</div></details>
+</section>
+
+<section class="s5" id="ceremonias">
+<h2><span>5</span>Ceremonias mínimas</h2>
+<p>Pequeños actos cotidianos con gran impacto. El saludo también educa: respetar la decisión de cada niño o niña de dar o no un beso, un abrazo o la mano.</p>
+<p class="hint">Ofrecer alternativas: elegí una.</p>
+<div class="chips" id="chips"></div>
+<div class="out" id="out" aria-live="polite">Cualquier opción es válida: el afecto no se impone, se construye con respeto.</div>
+</section>
+
+<section class="s6 b" id="proteccion">
+<h2><span>6</span>Factores de protección</h2>
+<p class="hint">Tocá cada factor para ver su fundamento.</p>
+<div class="flip" id="flip"></div>
+</section>
+
+<section class="s7" id="practica">
+<h2><span>7</span>Recomendaciones para la práctica</h2>
+<ul class="chk" id="chk"></ul>
+<div class="bar"><i id="bar"></i></div>
+<p class="hint" id="cnt">0 de 6 incorporadas</p>
+</section>
+
+<section class="s9 b" id="reflexion">
+<h2><span>8</span>Pregunta para pensar</h2>
+<p class="lead">¿Qué enseñamos cuando obligamos a un niño o una niña a dar un beso para ser educado/a y qué otras formas de enseñar el respeto y el cuidado podríamos construir?</p>
+<p class="hint">Tocá cada tarjeta para leer la reflexión.</p>
+<div class="cols">
+<div><h3>Lo que podemos enseñar sin querer</h3><div class="flip" id="f1" style="grid-template-columns:1fr;margin-top:10px"></div></div>
+<div><h3>Otras formas de construir respeto y cuidado</h3><div class="flip" id="f2" style="grid-template-columns:1fr;margin-top:10px"></div></div>
+</div>
+</section>
+
+<section class="s8 fin" id="conclusiones">
+<h2><span>9</span>Conclusiones</h2>
+<p>La educación sexual desde la infancia es una herramienta de prevención.</p>
+<p>Diferenciar juego y abuso requiere atender al contexto, la intensidad, el malestar y las asimetrías de poder.</p>
+<p>Las prácticas cotidianas de respeto configuran entornos protectores.</p>
+<p class="claim">Infancias cuidadas, infancias con derechos.</p>
+</section>
+</main>
+<footer></footer>
+
+<script>
+const crit=[
+["Origen","Espontáneo","Dirigido, con presión o secreto"],
+["Relación entre participantes","Simetría de edad y poder","Desigualdad de edad o poder"],
+["Vivencia","Curiosidad, disfrute","Malestar, miedo, silencio"],
+["Frecuencia e intensidad","Acorde a la edad","Persistente o invasiva"]];
+const cmp=document.getElementById("cmp");
+crit.forEach(c=>{const d=document.createElement("details");
+d.innerHTML='<summary>'+c[0]+'</summary><div class="row"><div class="j"><b>Juego / exploración</b>'+c[1]+'</div><div class="x"><b>Abuso / conducta problemática</b>'+c[2]+'</div></div>';
+d.querySelector("div.row").style.padding="0 10px 10px";cmp.appendChild(d)});
+
+const greet=[["Un “hola”","Una palabra alcanza para saludar."],["Un gesto","Un saludo con la mano o un choque de puños también es afecto."],["Una sonrisa","Sonreír es una forma de estar presente sin tocar."],["Un abrazo","Válido si es elegido, nunca si es exigido."],["Ninguno por ahora","Decir “no” también es una respuesta que se respeta."]];
+const chips=document.getElementById("chips"),out=document.getElementById("out");
+greet.forEach(g=>{const b=document.createElement("button");b.className="chip";b.type="button";b.textContent=g[0];b.setAttribute("aria-pressed","false");
+b.onclick=()=>{chips.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed","false"));b.setAttribute("aria-pressed","true");out.textContent=g[1]};chips.appendChild(b)});
+
+const fac=[["Autoestima positiva","Fomentar el reconocimiento de sí y de las propias emociones."],["Diálogo y validación","Escuchar y validar emociones (miedo, enojo, incomodidad) y brindar información adecuada a la edad."],["Límites claros","Garantizar el respeto por los límites propios y ajenos; el “no” es una forma de cuidarse."],["Vínculos saludables","Relaciones donde el cuerpo y la palabra sean valorados."]];
+const flip=document.getElementById("flip");
+fac.forEach(f=>{const b=document.createElement("button");b.className="card";b.type="button";b.setAttribute("aria-pressed","false");
+b.innerHTML='<span class="front"><strong>'+f[0]+'</strong><small>Tocá para ver</small></span><span class="back"><strong>'+f[0]+'</strong><small>'+f[1]+'</small></span>';
+b.onclick=()=>b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");flip.appendChild(b)});
+
+const rec=["Brindar información adecuada según la edad.","Validar emociones: miedo, enojo, incomodidad.","Escuchar y respetar los límites expresados.","Acompañar sin imponer afecto.","Reconocer señales de alerta y consultar ante la duda.","Construir espacios de diálogo y trabajo en red."];
+const chk=document.getElementById("chk");
+rec.forEach(r=>{const li=document.createElement("li");li.innerHTML='<label><input type="checkbox"><span>'+r+'</span></label>';chk.appendChild(li)});
+chk.addEventListener("change",()=>{const n=chk.querySelectorAll("input:checked").length;
+document.getElementById("cnt").textContent=n+" de 6 incorporadas";document.getElementById("bar").style.width=(n/6*100)+"%"});
+
+
+const mk=(id,arr)=>{const box=document.getElementById(id);arr.forEach(f=>{const b=document.createElement("button");b.className="card";b.type="button";b.setAttribute("aria-pressed","false");
+b.innerHTML='<span class="front"><strong>'+f[0]+'</strong><small>Tocá para ver</small></span><span class="back"><strong>'+f[0]+'</strong><small>'+f[1]+'</small></span>';
+b.onclick=()=>b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");box.appendChild(b)})};
+mk("f1",[["Que el afecto es una obligación","Dar un beso para cumplir con los adultos enseña que el cuerpo se entrega por cortesía y no por elección."],["Que su “no” no cuenta","La palabra y los límites de niños y niñas quedan por debajo de lo que otros esperan de ellos."],["Que hay que tolerar lo que incomoda","Aprender a callar una incomodidad corporal puede dificultar después reconocer y contar situaciones que no están bien."],["Que ser educado es complacer","La cortesía se confunde con obediencia, y no con respeto mutuo."]]);
+mk("f2",[["Ofrecer opciones de saludo","Un “hola”, un gesto, una sonrisa o un abrazo: elegir cómo saludar también es aprender a decidir."],["Enseñar con el ejemplo","Pedir permiso antes de abrazar o cargar a un niño o niña, y aceptar su respuesta, muestra el respeto en acción."],["Respaldar su decisión frente a otros adultos","Decir “ella decide cómo saludar” protege su palabra sin generar culpa por no cumplir."],["Explicar la cortesía sin contacto físico","Saludar con palabras y con la mirada es una forma de ser amable que no exige tocar."],["Preguntar y escuchar","“¿Cómo te sentís?” y “¿querés saludar?” abren un diálogo que fortalece la confianza."]]);
+const all=document.getElementById("all");let open=false;
+all.onclick=()=>{open=!open;document.querySelectorAll("details").forEach(d=>d.open=open);all.textContent=open?"Contraer todo":"Expandir todo"};
+</script>
+</body>
+</html>
